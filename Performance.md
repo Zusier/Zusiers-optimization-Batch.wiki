@@ -14,6 +14,5 @@ Activating Windows - If you guys don't have a windows key, you can use a KMS ser
 
 IF you want to tweak BIOS, go to [ReviOS Bios Guide](https://docs.google.com/document/d/1-izZaWrXaKIncYXDwmdY32YwdGCU5mDLJE6TW1Opnv8/edit#)
 
-After you tweak BIOS, you will need to install GPU Drivers. 
-
+After you tweak BIOS, you will need to install GPU Drivers. This will be for NVidia Only as the most you can do for AMD is tweak the settings in Radeon Adrenalin.
 
